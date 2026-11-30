@@ -226,7 +226,12 @@ Larger datasets that can be used as input to the `generate-dataset.py` script ar
 python generate-features.py --inputfile input.csv --outputfile output.csv --backfill 300 --windowsize 60 --stepsize 1 --timewindow
 ```
 
-Larger datasets that can be used as input to the `generate-features.py` script are available at [https://github.com/WSU-CASAS/smartwatch-data](https://github.com/WSU-CASAS/smartwatch-data). Scroll to the bottom of the README for pointers to actual data.
+Larger datasets that can be used as input to the `generate-features.py` script are available at the Zenodo repository at the following links:
+
+* [https://zenodo.org/records/20348567](https://zenodo.org/records/20348567)
+* [https://zenodo.org/records/20349098](https://zenodo.org/records/20349098)
+* [https://zenodo.org/records/20349135](https://zenodo.org/records/20349135)
+* [https://zenodo.org/records/20349208](https://zenodo.org/records/20349208)
 
 Smaller datasets, including `train.csv`, `test.csv`, and `data.csv`, are included with this distribution to facilitate testing the scripts.
 
