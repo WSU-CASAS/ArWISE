@@ -1,0 +1,12 @@
+geopy
+joblib
+keras
+keras-tuner
+matplotlib
+networkx
+numpy
+pandas
+scikit-learn
+seaborn
+tensorflow
+umap-learn

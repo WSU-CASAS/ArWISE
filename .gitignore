@@ -1,0 +1,39 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment and local configuration
+.env
+.env.*
+
+# Packaging and test artifacts
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Notebook and type-checker caches
+.ipynb_checkpoints/
+.mypy_cache/
+.pyre/
+.ruff_cache/
+
+# Generated visualizations
+*_pca.png
+*_umap.png
+*.png
+
+# Logs and local OS/editor files
+*.log
+.DS_Store
+.vscode/
