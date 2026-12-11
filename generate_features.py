@@ -119,7 +119,7 @@ def compute_features(df):
     features_dict['rotation_rate_y_mean'] = df['rotation_rate_y'].mean()
     features_dict['rotation_rate_z_mean'] = df['rotation_rate_z'].mean()
     features_dict['user_acceleration_x_mean'] = df['user_acceleration_x'].mean()
-    features_dict['user_acceleration_y_mean'] = df['user_acceleration_x'].mean()
+    features_dict['user_acceleration_y_mean'] = df['user_acceleration_y'].mean()
     features_dict['user_acceleration_z_mean'] = df['user_acceleration_z'].mean()
     features_dict['yaw_std'] = df['yaw'].std()
     features_dict['pitch_std'] = df['pitch'].std()
@@ -128,7 +128,7 @@ def compute_features(df):
     features_dict['rotation_rate_y_std'] = df['rotation_rate_y'].std()
     features_dict['rotation_rate_z_std'] = df['rotation_rate_z'].std()
     features_dict['user_acceleration_x_std'] = df['user_acceleration_x'].std()
-    features_dict['user_acceleration_y_std'] = df['user_acceleration_x'].std()
+    features_dict['user_acceleration_y_std'] = df['user_acceleration_y'].std()
     features_dict['user_acceleration_z_std'] = df['user_acceleration_z'].std()
 
     # Compute mean and stddev of magnitude of rotation and acceleration
